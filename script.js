@@ -29,7 +29,7 @@ summarizeBtn.addEventListener("click", function () {
     summaryOutput.textContent =
         summary + (words.length > 30 ? "..." : "");
 
-    const points = word.slice(0, 3);
+    const points = word.slice(0, 30);
 
     keyPoints.textContent =
         "Sample key words: " + points.join(", ");
