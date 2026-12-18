@@ -34,4 +34,3 @@ summarizeBtn.addEventListener("click", function () {
     keyPoints.textContent =
         "Sample key words: " + points.join(", ");
 });
-
